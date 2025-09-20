@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedGreenBlueTiles", "RedGreenBlueTiles\RedGreenBlueTiles.csproj", "{8108BD25-5DD8-4968-8BFD-79958852BD0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RedGreenBlueTilesTest", "RedGreenBlueTilesTest\RedGreenBlueTilesTest.csproj", "{0B380D06-1C8A-4B48-96FC-230498421325}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8108BD25-5DD8-4968-8BFD-79958852BD0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8108BD25-5DD8-4968-8BFD-79958852BD0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8108BD25-5DD8-4968-8BFD-79958852BD0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8108BD25-5DD8-4968-8BFD-79958852BD0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0B380D06-1C8A-4B48-96FC-230498421325}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0B380D06-1C8A-4B48-96FC-230498421325}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0B380D06-1C8A-4B48-96FC-230498421325}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0B380D06-1C8A-4B48-96FC-230498421325}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A352B858-78F7-4151-8580-FCF8CA3BE5AD}
+	EndGlobalSection
+EndGlobal
